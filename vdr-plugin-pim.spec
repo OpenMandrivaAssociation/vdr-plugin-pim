@@ -3,7 +3,7 @@
 Summary:	VDR plugin: Simple Personal Information Manager
 Name:		vdr-plugin-%plugin
 Version:	0.0.8
-Release:	7
+Release:	8
 Group:		Video
 License:	GPL
 URL:		https://pim.vdr-developer.org/
@@ -19,8 +19,8 @@ store events.
 
 %prep
 %setup -q -n %plugin-%version
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 %vdr_plugin_prep
 
 %build
